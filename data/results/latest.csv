@@ -179,85 +179,85 @@ Index,BSE-100.BO,BSE 100,Broad,BSE,,D,Approaching,Supply,RBD,A+,13.0,27687.45,27
 Index,BSE-200.BO,BSE 200,Broad,BSE,,D,Approaching,Supply,RBD,A+,13.0,12067.59,12107.34,11736.2,2.75,2024-09-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
 Index,BSE-500.BO,BSE 500,Broad,BSE,,D,Approaching,Supply,RBD,A+,13.0,38614.95,38740.08,37611.84,2.6,2024-09-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
 Index,^BSESN,BSE Sensex,Broad,BSE,,M,Reacting,Supply,DBD,C,4.5,80555.68,85871.73,83367.37,-3.49,2026-02-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,1.5,0.0
-Index,Nifty 100,Nifty 100,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,27253.85,27335.65,26546.6,2.6,2024-09-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty 50,Nifty 50,Broad,NSE,,M,Reacting,Supply,DBD,C,6.0,24796.5,26341.2,25648.5,-3.44,2026-02-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,3.0,0.0
-Index,Nifty 500,Nifty 500,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,24489.55,24573.4,24049.25,1.8,2024-09-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Microcap 250,Nifty Microcap 250,Broad,NSE,,D,Approaching,Supply,RBD,A,12.0,25777.65,25938.6,25110.65,2.59,2026-11-13,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,1.0
-Index,Nifty MidSmallcap 400,Nifty MidSmallcap 400,Broad,NSE,,D,Approaching,Supply,RBD,A,11.0,21185.95,21249.6,21034.25,0.72,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Midcap Select,Nifty Midcap Select,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,14603.4,14664.6,14411.05,1.32,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,2.0
-Index,Nifty Smallcap 100,Nifty Smallcap 100,Broad,NSE,,D,Reacting,Supply,RBD,A,11.0,19684.75,19998.2,19758.0,-0.37,2026-09-23,2026-12-03,0.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Smallcap 250,Nifty Smallcap 250,Broad,NSE,,D,Approaching,Demand,RBR,A,12.0,17943.45,17922.65,18051.1,0.6,2026-11-30,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Smallcap 250,Nifty Smallcap 250,Broad,NSE,,D,Approaching,Supply,RBD,A,11.0,18155.5,18418.4,18051.1,0.58,2026-09-23,2026-12-03,2.0,2.0,2.0,2.0,2.0,0.0,1.0
-Index,Nifty Smallcap 250,Nifty Smallcap 250,Broad,NSE,,Q,Reacting,Supply,RBD,B,9.0,17752.25,18688.3,18051.1,-1.68,2024-07-01,2026-12-03,0.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Smallcap 500,Nifty Smallcap 500,Broad,NSE,,D,Approaching,Supply,DBD,A,12.0,20830.45,20881.35,20438.5,1.88,2026-09-25,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Total Market,Nifty Total Market,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,13794.75,13842.6,13551.9,1.76,2024-09-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Energy,Nifty Energy,Sectoral,NSE,,D,Approaching,Supply,RBD,A+,13.0,38223.4,38527.65,37256.95,2.53,2026-09-10,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty FMCG,Nifty FMCG,Sectoral,NSE,,M,Reacting,Supply,DBD,C,4.5,48794.2,50550.15,48801.15,-0.01,2026-06-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,1.5,0.0
-Index,Nifty Financial Services,Nifty Financial Services,Sectoral,NSE,,D,Approaching,Demand,RBR,A,11.0,28119.3,27868.3,28613.0,1.76,2026-11-18,2026-12-03,2.0,1.0,2.0,2.0,2.0,2.0,0.0
-Index,Nifty Financial Services Ex-Bank,Nifty Financial Services Ex-Bank,Sectoral,NSE,,D,Approaching,Supply,RBD,A,11.0,32569.55,32953.6,32221.3,1.07,2026-12-01,2026-12-03,2.0,2.0,2.0,0.0,0.0,3.0,2.0
-Index,Nifty IT,Nifty IT,Sectoral,NSE,,D,Approaching,Supply,RBD,A,12.0,33197.4,33443.7,32296.95,2.71,2026-11-30,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,1.0
-Index,Nifty Metal,Nifty Metal,Sectoral,NSE,,M,Reacting,Demand,RBR,C,4.0,12240.65,10819.85,11823.8,-3.41,2026-01-01,2026-12-03,0.0,1.0,1.0,0.0,0.0,2.0,0.0
-Index,NIFTY100 Alpha 30,NIFTY100 Alpha 30,Thematic,NSE,,W,Approaching,Supply,DBD,A,11.0,18366.5,18668.45,17892.1,2.58,2026-08-17,2026-12-03,2.0,1.0,2.0,2.0,2.0,2.0,0.0
-Index,NIFTY200 Quality 30,NIFTY200 Quality 30,Thematic,NSE,,W,Approaching,Supply,DBD,A+,13.0,20609.1,20694.4,20077.55,2.58,2026-08-24,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,1.0
-Index,NIFTY50 Equal Weight,NIFTY50 Equal Weight,Thematic,NSE,,D,Approaching,Demand,RBR,A,11.0,32985.0,32670.3,33894.1,2.76,2026-11-05,2026-12-03,2.0,1.0,2.0,2.0,2.0,2.0,0.0
-Index,NIFTY500 Value 50,NIFTY500 Value 50,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,15031.1,14866.2,15419.1,2.58,2026-11-03,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Alpha Low-Volatility 30,Nifty Alpha Low-Volatility 30,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,26154.65,25899.4,26883.1,2.79,2026-11-05,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Alpha Low-Volatility 30,Nifty Alpha Low-Volatility 30,Thematic,NSE,,D,Approaching,Supply,RBD,A+,15.0,27674.05,27713.45,26883.1,2.86,2026-08-10,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,2.0
-Index,Nifty Alpha Quality Low-Volatility 30,Nifty Alpha Quality Low-Volatility 30,Thematic,NSE,,M,Reacting,Supply,RBD,B,9.0,23114.45,23518.0,23171.2,-0.25,2026-08-01,2026-12-03,0.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Alpha Quality Value Low-Volatility 30,Nifty Alpha Quality Value Low-Volatility 30,Thematic,NSE,,D,Approaching,Demand,DBR,A,12.0,19762.55,19589.65,20066.85,1.54,2026-11-16,2026-12-03,2.0,2.0,1.0,2.0,2.0,3.0,0.0
-Index,Nifty Alpha Quality Value Low-Volatility 30,Nifty Alpha Quality Value Low-Volatility 30,Thematic,NSE,,D,Approaching,Supply,DBD,A+,14.0,20576.25,20680.45,20066.85,2.48,2026-08-12,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,2.0
-Index,Nifty Alpha Quality Value Low-Volatility 30,Nifty Alpha Quality Value Low-Volatility 30,Thematic,NSE,,W,Approaching,Supply,RBD,A+,13.0,20652.35,20836.5,20066.85,2.84,2026-08-03,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,1.0
-Index,Nifty CPSE,Nifty CPSE,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,6222.55,6191.6,6326.15,1.66,2026-11-26,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Dividend Opportunities 50,Nifty Dividend Opportunities 50,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,5706.8,5663.0,5877.05,2.98,2026-11-03,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Dividend Opportunities 50,Nifty Dividend Opportunities 50,Thematic,NSE,,M,Reacting,Supply,RBD,C,4.0,5862.35,6076.85,5877.05,-0.25,2026-08-01,2026-12-03,0.0,2.0,2.0,0.0,0.0,0.0,0.0
-Index,Nifty EV & New Age Automotive,Nifty EV & New Age Automotive,Thematic,NSE,,D,Approaching,Demand,DBR,A,11.0,3156.4,3116.95,3211.55,1.75,2026-11-17,2026-12-03,2.0,1.0,2.0,0.0,2.0,3.0,1.0
-Index,Nifty EV & New Age Automotive,Nifty EV & New Age Automotive,Thematic,NSE,,M,Approaching,Supply,RBD,B,8.0,3282.75,3422.5,3211.55,2.17,2026-08-01,2026-12-03,2.0,2.0,2.0,0.0,0.0,2.0,0.0
-Index,Nifty India Consumption,Nifty India Consumption,Thematic,NSE,,D,Approaching,Supply,RBD,A+,14.0,12550.1,12634.8,12254.95,2.35,2025-10-28,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,2.0
-Index,Nifty India Consumption,Nifty India Consumption,Thematic,NSE,,W,Approaching,Demand,RBR,A,11.0,11965.9,11836.65,12254.95,2.42,2026-11-09,2026-12-03,2.0,1.0,2.0,2.0,2.0,2.0,0.0
-Index,Nifty India FPI 150,Nifty India FPI 150,Thematic,NSE,,D,Approaching,Demand,RBR,A,11.0,1569.85,1556.95,1616.85,2.99,2026-11-05,2026-12-03,2.0,1.0,2.0,2.0,2.0,2.0,0.0
-Index,Nifty India Internet,Nifty India Internet,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,1438.2,1430.45,1464.75,1.85,2026-11-27,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty India Internet,Nifty India Internet,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,1500.25,1507.95,1464.75,2.37,2026-09-23,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty India Manufacturing,Nifty India Manufacturing,Thematic,NSE,,W,Approaching,Supply,DBD,A+,13.0,16474.35,16655.6,16165.25,1.88,2026-08-17,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,1.0
-Index,Nifty India Manufacturing,Nifty India Manufacturing,Thematic,NSE,,M,Approaching,Supply,RBD,A,11.0,16458.4,16701.8,16165.25,1.78,2026-08-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty India Tourism,Nifty India Tourism,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,8723.95,8753.6,8471.0,2.9,2025-12-05,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Infrastructure,Nifty Infrastructure,Thematic,NSE,,M,Reacting,Supply,RBD,C,3.0,8920.65,9743.8,9465.95,-6.11,2025-11-01,2026-12-03,0.0,2.0,1.0,0.0,0.0,0.0,0.0
-Index,Nifty Low Volatility 50,Nifty Low Volatility 50,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,25388.35,25490.1,25131.6,1.01,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,2.0
-Index,Nifty Low Volatility 50,Nifty Low Volatility 50,Thematic,NSE,,M,Reacting,Supply,RBD,C,3.0,24589.4,25912.8,25131.6,-2.21,2025-10-01,2026-12-03,0.0,2.0,1.0,0.0,0.0,0.0,0.0
-Index,Nifty MidSmallcap400 Momentum Quality 100,Nifty MidSmallcap400 Momentum Quality 100,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,51955.55,51794.4,52505.15,1.06,2026-11-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty MidSmallcap400 Momentum Quality 100,Nifty MidSmallcap400 Momentum Quality 100,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,52725.2,52891.6,52505.15,0.42,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Midcap150 Momentum 50,Nifty Midcap150 Momentum 50,Thematic,NSE,,D,Approaching,Supply,DBD,A,11.5,65795.75,67749.95,64049.35,2.65,2024-12-13,2026-12-03,2.0,1.0,1.0,2.0,2.0,1.5,2.0
-Index,Nifty Midcap150 Momentum 50,Nifty Midcap150 Momentum 50,Thematic,NSE,,M,Reacting,Supply,DBD,C,6.0,63496.1,68439.8,64049.35,-0.87,2024-11-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,2.0,1.0
-Index,Nifty Midcap150 Quality 50,Nifty Midcap150 Quality 50,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,24101.65,24201.1,23454.5,2.69,2026-09-07,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Midcap150 Quality 50,Nifty Midcap150 Quality 50,Thematic,NSE,,D,Approaching,Supply,RBD,A,12.0,23649.25,23733.5,23454.5,0.82,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,1.0
-Index,Nifty Mobility,Nifty Mobility,Thematic,NSE,,D,Reacting,Demand,DBR,B,8.0,23570.8,23208.9,23558.65,-0.05,2026-11-16,2026-12-03,0.0,2.0,1.0,0.0,2.0,2.0,1.0
-Index,Nifty Non-Cyclical Consumer,Nifty Non-Cyclical Consumer,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,16128.5,16179.1,15705.25,2.62,2025-12-04,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Non-Cyclical Consumer,Nifty Non-Cyclical Consumer,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,15884.65,15937.25,15705.25,1.13,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Quality Low-Volatility 30,Nifty Quality Low-Volatility 30,Thematic,NSE,,D,Approaching,Supply,RBD,A+,15.0,17837.05,17900.1,17325.8,2.87,2026-01-07,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,2.0
-Index,Nifty Quality Low-Volatility 30,Nifty Quality Low-Volatility 30,Thematic,NSE,,M,Approaching,Supply,RBD,A,11.0,17655.85,17900.1,17325.8,1.87,2025-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Rural,Nifty Rural,Thematic,NSE,,M,Reacting,Supply,RBD,C,3.0,15153.05,16396.4,15356.85,-1.34,2025-11-01,2026-12-03,0.0,2.0,1.0,0.0,0.0,0.0,0.0
-Index,Nifty SME EMERGE,Nifty SME EMERGE,Thematic,NSE,,D,Approaching,Supply,DBD,A,11.0,14550.2,14625.45,14201.65,2.4,2026-11-17,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Services Sector,Nifty Services Sector,Thematic,NSE,,M,Reacting,Supply,DBD,C,7.5,32325.6,34549.75,33188.6,-2.67,2026-01-01,2026-12-03,0.0,2.0,2.0,0.0,2.0,1.5,0.0
-Index,Nifty Shariah 25,Nifty Shariah 25,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,8238.5,8272.75,8130.7,1.31,2026-11-30,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty Top 10 Equal Weight,Nifty Top 10 Equal Weight,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,9355.25,9295.65,9478.15,1.31,2026-11-17,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty Top 10 Equal Weight,Nifty Top 10 Equal Weight,Thematic,NSE,,M,Reacting,Supply,DBD,B,8.0,9257.4,10003.85,9478.15,-2.38,2026-02-01,2026-12-03,0.0,2.0,2.0,0.0,2.0,2.0,0.0
-Index,Nifty Top 15 Equal Weight,Nifty Top 15 Equal Weight,Thematic,NSE,,M,Reacting,Supply,DBD,C,5.0,10399.65,11021.25,10613.85,-2.06,2026-02-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,2.0,0.0
-Index,Nifty Top 20 Equal Weight,Nifty Top 20 Equal Weight,Thematic,NSE,,M,Reacting,Supply,DBD,C,5.0,9188.6,9768.2,9492.25,-3.3,2026-02-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,2.0,0.0
-Index,Nifty Total Market Momentum Quality 50,Nifty Total Market Momentum Quality 50,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,43812.25,43598.25,44973.15,2.65,2026-11-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,2.0,0.0
-Index,Nifty100 Equal Weight,Nifty100 Equal Weight,Thematic,NSE,,M,Reacting,Supply,RBD,B,9.0,34994.75,35705.95,35182.95,-0.54,2026-08-01,2026-12-03,0.0,2.0,2.0,2.0,0.0,3.0,0.0
-Index,Nifty100 Low Volatility 30,Nifty100 Low Volatility 30,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,20354.0,20190.1,20631.9,1.37,2026-11-17,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,1.0
-Index,Nifty100 Low Volatility 30,Nifty100 Low Volatility 30,Thematic,NSE,,M,Reacting,Supply,DBD,C,3.0,20184.1,21123.25,20631.9,-2.22,2026-02-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,0.0,0.0
-Index,Nifty200 Alpha 30,Nifty200 Alpha 30,Thematic,NSE,,Q,Reacting,Supply,RBD,C,6.0,26392.2,29547.3,26647.75,-0.97,2024-07-01,2026-12-03,0.0,2.0,2.0,0.0,0.0,2.0,0.0
-Index,Nifty200 Momentum 30,Nifty200 Momentum 30,Thematic,NSE,,M,Reacting,Supply,DBD,C,6.0,29357.75,31955.2,30574.35,-4.14,2026-01-01,2026-12-03,0.0,1.0,2.0,0.0,0.0,3.0,0.0
-Index,Nifty50 Value 20,Nifty50 Value 20,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,12408.8,12323.65,12624.4,1.74,2026-11-18,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,1.0
-Index,Nifty50 Value 20,Nifty50 Value 20,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,12970.65,13068.3,12624.4,2.67,2026-02-25,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Flexicap Quality 30,Nifty500 Flexicap Quality 30,Thematic,NSE,,D,Approaching,Supply,RBD,A,12.0,10291.95,10331.7,10131.8,1.56,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,1.0
-Index,Nifty500 Low Volatility 50,Nifty500 Low Volatility 50,Thematic,NSE,,D,Approaching,Demand,DBR,A+,13.0,22450.35,22281.1,22821.75,1.65,2026-11-16,2026-12-03,2.0,2.0,1.0,2.0,2.0,3.0,1.0
-Index,Nifty500 Low Volatility 50,Nifty500 Low Volatility 50,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,23474.05,23544.25,22821.75,2.78,2026-01-07,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Momentum 50,Nifty500 Momentum 50,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,54387.65,54235.9,55441.65,1.94,2026-11-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Momentum 50,Nifty500 Momentum 50,Thematic,NSE,,D,Approaching,Supply,DBD,A+,13.0,56534.65,56996.7,55441.65,1.93,2025-01-07,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Momentum 50,Nifty500 Momentum 50,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,55985.8,56142.85,55441.65,0.97,2026-08-28,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Multicap India Manufacturing 50:30:20,Nifty500 Multicap India Manufacturing 50:30:20,Thematic,NSE,,M,Reacting,Supply,RBD,C,7.5,16861.15,17180.3,17037.35,-1.05,2026-08-01,2026-12-03,0.0,2.0,2.0,2.0,0.0,1.5,0.0
-Index,Nifty500 Multicap Momentum Quality 50,Nifty500 Multicap Momentum Quality 50,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,40827.95,40629.95,41620.25,1.94,2026-11-27,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Quality 50,Nifty500 Quality 50,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,19556.4,19619.05,19296.0,1.33,2026-09-08,2026-12-03,2.0,1.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Quality 50,Nifty500 Quality 50,Thematic,NSE,,W,Approaching,Supply,DBD,A+,13.0,19814.1,19888.9,19296.0,2.61,2026-08-24,2026-12-03,2.0,2.0,2.0,2.0,2.0,3.0,0.0
-Index,Nifty500 Shariah,Nifty500 Shariah,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,7071.35,7087.2,7016.75,0.77,2026-12-01,2026-12-03,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty 100,Nifty 100,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,27253.85,27335.65,26590.95,2.43,2024-09-27,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty 50,Nifty 50,Broad,NSE,,M,Reacting,Supply,DBD,C,6.0,24796.5,26341.2,25698.9,-3.64,2026-02-01,2026-12-04,0.0,1.0,2.0,0.0,0.0,3.0,0.0
+Index,Nifty 500,Nifty 500,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,24489.55,24573.4,24066.25,1.73,2024-09-27,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Microcap 250,Nifty Microcap 250,Broad,NSE,,D,Approaching,Supply,RBD,A,12.0,25777.65,25938.6,25114.4,2.57,2026-11-13,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,1.0
+Index,Nifty MidSmallcap 400,Nifty MidSmallcap 400,Broad,NSE,,D,Approaching,Supply,RBD,A,11.0,21185.95,21249.6,21004.3,0.86,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Midcap Select,Nifty Midcap Select,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,14603.4,14664.6,14375.9,1.56,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,2.0
+Index,Nifty Smallcap 100,Nifty Smallcap 100,Broad,NSE,,D,Reacting,Supply,RBD,A,11.0,19684.75,19998.2,19718.6,-0.17,2026-09-23,2026-12-04,0.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Smallcap 250,Nifty Smallcap 250,Broad,NSE,,D,Approaching,Supply,RBD,A+,14.0,18155.5,18418.4,18005.75,0.82,2026-09-23,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,1.0
+Index,Nifty Smallcap 250,Nifty Smallcap 250,Broad,NSE,,Q,Reacting,Supply,RBD,B,9.0,17752.25,18688.3,18005.75,-1.43,2024-07-01,2026-12-04,0.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Smallcap 500,Nifty Smallcap 500,Broad,NSE,,D,Approaching,Supply,DBD,A,12.0,20830.45,20881.35,20401.95,2.06,2026-09-25,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Total Market,Nifty Total Market,Broad,NSE,,D,Approaching,Supply,RBD,A+,13.0,13794.75,13842.6,13561.15,1.69,2024-09-27,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty FMCG,Nifty FMCG,Sectoral,NSE,,M,Reacting,Supply,DBD,C,4.5,48794.2,50550.15,49210.1,-0.85,2026-06-01,2026-12-04,0.0,1.0,2.0,0.0,0.0,1.5,0.0
+Index,Nifty Financial Services,Nifty Financial Services,Sectoral,NSE,,D,Approaching,Demand,RBR,A,11.0,28119.3,27868.3,28733.4,2.18,2026-11-18,2026-12-04,2.0,1.0,2.0,2.0,2.0,2.0,0.0
+Index,Nifty Financial Services Ex-Bank,Nifty Financial Services Ex-Bank,Sectoral,NSE,,D,Approaching,Supply,RBD,A,11.0,32569.55,32953.6,32011.8,1.71,2026-12-01,2026-12-04,2.0,2.0,2.0,0.0,0.0,3.0,2.0
+Index,Nifty IT,Nifty IT,Sectoral,NSE,,D,Approaching,Supply,RBD,A,12.0,33197.4,33443.7,32923.9,0.82,2026-11-30,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,1.0
+Index,Nifty IT,Nifty IT,Sectoral,NSE,,Q,Approaching,Supply,DBD,C,6.5,33655.1,40301.4,32923.9,2.17,2025-04-01,2026-12-04,2.0,1.0,1.0,0.0,0.0,1.5,1.0
+Index,Nifty Metal,Nifty Metal,Sectoral,NSE,,M,Reacting,Demand,RBR,C,4.0,12240.65,10819.85,11801.2,-3.59,2026-01-01,2026-12-04,0.0,1.0,1.0,0.0,0.0,2.0,0.0
+Index,Nifty Pharma,Nifty Pharma,Sectoral,NSE,,D,Approaching,Demand,RBR,A,11.0,29096.35,28877.95,29840.55,2.56,2026-11-26,2026-12-04,2.0,1.0,2.0,2.0,2.0,2.0,0.0
+Index,NIFTY200 Quality 30,NIFTY200 Quality 30,Thematic,NSE,,W,Approaching,Supply,DBD,A+,13.0,20609.1,20694.4,20100.55,2.47,2026-08-24,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,1.0
+Index,NIFTY50 Equal Weight,NIFTY50 Equal Weight,Thematic,NSE,,D,Approaching,Demand,RBR,A,11.0,32985.0,32670.3,33842.65,2.6,2026-11-05,2026-12-04,2.0,1.0,2.0,2.0,2.0,2.0,0.0
+Index,NIFTY500 Value 50,NIFTY500 Value 50,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,15031.1,14866.2,15450.3,2.79,2026-11-03,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Alpha Low-Volatility 30,Nifty Alpha Low-Volatility 30,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,26154.65,25899.4,26742.3,2.25,2026-11-05,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Alpha Quality Low-Volatility 30,Nifty Alpha Quality Low-Volatility 30,Thematic,NSE,,M,Reacting,Supply,RBD,B,9.0,23114.45,23518.0,23119.75,-0.02,2026-08-01,2026-12-04,0.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Alpha Quality Value Low-Volatility 30,Nifty Alpha Quality Value Low-Volatility 30,Thematic,NSE,,D,Approaching,Demand,DBR,A,12.0,19762.55,19589.65,20039.2,1.4,2026-11-16,2026-12-04,2.0,2.0,1.0,2.0,2.0,3.0,0.0
+Index,Nifty Alpha Quality Value Low-Volatility 30,Nifty Alpha Quality Value Low-Volatility 30,Thematic,NSE,,D,Approaching,Supply,DBD,A+,14.0,20576.25,20680.45,20039.2,2.61,2026-08-12,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,2.0
+Index,Nifty Alpha Quality Value Low-Volatility 30,Nifty Alpha Quality Value Low-Volatility 30,Thematic,NSE,,W,Approaching,Supply,RBD,A+,13.0,20652.35,20836.5,20039.2,2.97,2026-08-03,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,1.0
+Index,Nifty CPSE,Nifty CPSE,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,6222.55,6191.6,6261.4,0.62,2026-11-26,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Dividend Opportunities 50,Nifty Dividend Opportunities 50,Thematic,NSE,,M,Reacting,Supply,RBD,C,4.0,5862.35,6076.85,5923.35,-1.04,2026-08-01,2026-12-04,0.0,2.0,2.0,0.0,0.0,0.0,0.0
+Index,Nifty EV & New Age Automotive,Nifty EV & New Age Automotive,Thematic,NSE,,D,Approaching,Demand,DBR,A,11.0,3156.4,3116.95,3210.45,1.71,2026-11-17,2026-12-04,2.0,1.0,2.0,0.0,2.0,3.0,1.0
+Index,Nifty EV & New Age Automotive,Nifty EV & New Age Automotive,Thematic,NSE,,M,Approaching,Supply,RBD,B,8.0,3282.75,3422.5,3210.45,2.2,2026-08-01,2026-12-04,2.0,2.0,2.0,0.0,0.0,2.0,0.0
+Index,Nifty India Consumption,Nifty India Consumption,Thematic,NSE,,D,Approaching,Supply,RBD,A+,14.0,12550.1,12634.8,12227.35,2.57,2025-10-28,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,2.0
+Index,Nifty India Consumption,Nifty India Consumption,Thematic,NSE,,W,Approaching,Demand,RBR,A,11.0,11965.9,11836.65,12227.35,2.18,2026-11-09,2026-12-04,2.0,1.0,2.0,2.0,2.0,2.0,0.0
+Index,Nifty India FPI 150,Nifty India FPI 150,Thematic,NSE,,D,Approaching,Demand,RBR,A,11.0,1569.85,1556.95,1616.85,2.99,2026-11-05,2026-12-04,2.0,1.0,2.0,2.0,2.0,2.0,0.0
+Index,Nifty India Internet,Nifty India Internet,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,1438.2,1430.45,1461.1,1.59,2026-11-27,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty India Internet,Nifty India Internet,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,1500.25,1507.95,1461.1,2.61,2026-09-23,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty India Manufacturing,Nifty India Manufacturing,Thematic,NSE,,W,Approaching,Supply,DBD,A+,13.0,16474.35,16655.6,16083.15,2.37,2026-08-17,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,1.0
+Index,Nifty India Manufacturing,Nifty India Manufacturing,Thematic,NSE,,M,Approaching,Supply,RBD,A,11.0,16458.4,16701.8,16083.15,2.28,2026-08-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty India Tourism,Nifty India Tourism,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,8723.95,8753.6,8465.9,2.96,2025-12-05,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Infrastructure,Nifty Infrastructure,Thematic,NSE,,M,Reacting,Supply,RBD,C,3.0,8920.65,9743.8,9424.15,-5.64,2025-11-01,2026-12-04,0.0,2.0,1.0,0.0,0.0,0.0,0.0
+Index,Nifty Low Volatility 50,Nifty Low Volatility 50,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,25388.35,25490.1,25116.75,1.07,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,2.0
+Index,Nifty Low Volatility 50,Nifty Low Volatility 50,Thematic,NSE,,M,Reacting,Supply,RBD,C,3.0,24589.4,25912.8,25116.75,-2.14,2025-10-01,2026-12-04,0.0,2.0,1.0,0.0,0.0,0.0,0.0
+Index,Nifty MidSmallcap400 Momentum Quality 100,Nifty MidSmallcap400 Momentum Quality 100,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,51955.55,51794.4,52442.25,0.94,2026-11-27,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty MidSmallcap400 Momentum Quality 100,Nifty MidSmallcap400 Momentum Quality 100,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,52725.2,52891.6,52442.25,0.54,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Midcap Liquid 15,Nifty Midcap Liquid 15,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,16928.95,17036.9,16641.05,1.7,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Midcap150 Momentum 50,Nifty Midcap150 Momentum 50,Thematic,NSE,,D,Approaching,Supply,DBD,A,11.5,65795.75,67749.95,63956.35,2.8,2024-12-13,2026-12-04,2.0,1.0,1.0,2.0,2.0,1.5,2.0
+Index,Nifty Midcap150 Momentum 50,Nifty Midcap150 Momentum 50,Thematic,NSE,,M,Reacting,Supply,DBD,C,6.0,63496.1,68439.8,63956.35,-0.72,2024-11-01,2026-12-04,0.0,1.0,2.0,0.0,0.0,2.0,1.0
+Index,Nifty Midcap150 Quality 50,Nifty Midcap150 Quality 50,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,24101.65,24201.1,23380.7,2.99,2026-09-07,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Midcap150 Quality 50,Nifty Midcap150 Quality 50,Thematic,NSE,,D,Approaching,Supply,RBD,A,12.0,23649.25,23733.5,23380.7,1.14,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,1.0
+Index,Nifty Mobility,Nifty Mobility,Thematic,NSE,,D,Reacting,Demand,DBR,B,8.0,23570.8,23208.9,23527.55,-0.18,2026-11-16,2026-12-04,0.0,2.0,1.0,0.0,2.0,2.0,1.0
+Index,Nifty Non-Cyclical Consumer,Nifty Non-Cyclical Consumer,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,16128.5,16179.1,15691.35,2.71,2025-12-04,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Non-Cyclical Consumer,Nifty Non-Cyclical Consumer,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,15884.65,15937.25,15691.35,1.22,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Quality Low-Volatility 30,Nifty Quality Low-Volatility 30,Thematic,NSE,,D,Approaching,Supply,RBD,A+,15.0,17837.05,17900.1,17366.05,2.64,2026-01-07,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,2.0
+Index,Nifty Quality Low-Volatility 30,Nifty Quality Low-Volatility 30,Thematic,NSE,,D,Reacting,Supply,DBD,B,10.0,17361.0,17532.5,17366.05,-0.03,2026-01-16,2026-12-04,0.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Quality Low-Volatility 30,Nifty Quality Low-Volatility 30,Thematic,NSE,,M,Approaching,Supply,RBD,A,11.0,17655.85,17900.1,17366.05,1.64,2025-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Rural,Nifty Rural,Thematic,NSE,,M,Reacting,Supply,RBD,C,3.0,15153.05,16396.4,15308.95,-1.03,2025-11-01,2026-12-04,0.0,2.0,1.0,0.0,0.0,0.0,0.0
+Index,Nifty SME EMERGE,Nifty SME EMERGE,Thematic,NSE,,D,Approaching,Supply,DBD,A,11.0,14550.2,14625.45,14200.75,2.4,2026-11-17,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Services Sector,Nifty Services Sector,Thematic,NSE,,M,Reacting,Supply,DBD,C,7.5,32325.6,34549.75,33337.9,-3.13,2026-01-01,2026-12-04,0.0,2.0,2.0,0.0,2.0,1.5,0.0
+Index,Nifty Shariah 25,Nifty Shariah 25,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,8238.5,8272.75,8135.0,1.26,2026-11-30,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty Top 10 Equal Weight,Nifty Top 10 Equal Weight,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,9355.25,9295.65,9572.4,2.32,2026-11-17,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty Top 10 Equal Weight,Nifty Top 10 Equal Weight,Thematic,NSE,,M,Reacting,Supply,DBD,B,8.0,9257.4,10003.85,9572.4,-3.4,2026-02-01,2026-12-04,0.0,2.0,2.0,0.0,2.0,2.0,0.0
+Index,Nifty Top 15 Equal Weight,Nifty Top 15 Equal Weight,Thematic,NSE,,M,Reacting,Supply,DBD,C,5.0,10399.65,11021.25,10687.25,-2.77,2026-02-01,2026-12-04,0.0,1.0,2.0,0.0,0.0,2.0,0.0
+Index,Nifty Top 20 Equal Weight,Nifty Top 20 Equal Weight,Thematic,NSE,,M,Reacting,Supply,DBD,C,5.0,9188.6,9768.2,9542.0,-3.85,2026-02-01,2026-12-04,0.0,1.0,2.0,0.0,0.0,2.0,0.0
+Index,Nifty Total Market Momentum Quality 50,Nifty Total Market Momentum Quality 50,Thematic,NSE,,D,Approaching,Demand,RBR,A,12.0,43812.25,43598.25,44771.65,2.19,2026-11-27,2026-12-04,2.0,2.0,2.0,2.0,2.0,2.0,0.0
+Index,Nifty Transportation & Logistics,Nifty Transportation & Logistics,Thematic,NSE,,D,Reacting,Demand,DBR,B,8.0,26240.0,25783.1,26217.9,-0.08,2026-11-16,2026-12-04,0.0,2.0,1.0,0.0,2.0,2.0,1.0
+Index,Nifty100 Equal Weight,Nifty100 Equal Weight,Thematic,NSE,,M,Reacting,Supply,RBD,B,9.0,34994.75,35705.95,35136.8,-0.41,2026-08-01,2026-12-04,0.0,2.0,2.0,2.0,0.0,3.0,0.0
+Index,Nifty100 Low Volatility 30,Nifty100 Low Volatility 30,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,20354.0,20190.1,20598.8,1.2,2026-11-17,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,1.0
+Index,Nifty100 Low Volatility 30,Nifty100 Low Volatility 30,Thematic,NSE,,M,Reacting,Supply,DBD,C,3.0,20184.1,21123.25,20598.8,-2.05,2026-02-01,2026-12-04,0.0,1.0,2.0,0.0,0.0,0.0,0.0
+Index,Nifty200 Alpha 30,Nifty200 Alpha 30,Thematic,NSE,,Q,Reacting,Supply,RBD,C,6.0,26392.2,29547.3,26569.1,-0.67,2024-07-01,2026-12-04,0.0,2.0,2.0,0.0,0.0,2.0,0.0
+Index,Nifty200 Momentum 30,Nifty200 Momentum 30,Thematic,NSE,,M,Reacting,Supply,DBD,C,6.0,29357.75,31955.2,30436.2,-3.67,2026-01-01,2026-12-04,0.0,1.0,2.0,0.0,0.0,3.0,0.0
+Index,Nifty50 Value 20,Nifty50 Value 20,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,12408.8,12323.65,12713.95,2.46,2026-11-18,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,1.0
+Index,Nifty50 Value 20,Nifty50 Value 20,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,13082.15,13137.65,12713.95,2.81,2026-02-23,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty50 Value 20,Nifty50 Value 20,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,12970.65,13068.3,12713.95,1.98,2026-02-25,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty500 Flexicap Quality 30,Nifty500 Flexicap Quality 30,Thematic,NSE,,D,Approaching,Supply,RBD,A,12.0,10291.95,10331.7,10163.1,1.25,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,1.0
+Index,Nifty500 Low Volatility 50,Nifty500 Low Volatility 50,Thematic,NSE,,D,Approaching,Demand,DBR,A+,13.0,22450.35,22281.1,22756.45,1.36,2026-11-16,2026-12-04,2.0,2.0,1.0,2.0,2.0,3.0,1.0
+Index,Nifty500 Momentum 50,Nifty500 Momentum 50,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,54387.65,54235.9,55227.7,1.54,2026-11-27,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty500 Momentum 50,Nifty500 Momentum 50,Thematic,NSE,,D,Approaching,Supply,DBD,A+,13.0,56534.65,56996.7,55227.7,2.31,2025-01-07,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty500 Momentum 50,Nifty500 Momentum 50,Thematic,NSE,,D,Approaching,Supply,RBD,A+,13.0,55985.8,56142.85,55227.7,1.35,2026-08-28,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty500 Multicap India Manufacturing 50:30:20,Nifty500 Multicap India Manufacturing 50:30:20,Thematic,NSE,,M,Reacting,Supply,RBD,C,7.5,16861.15,17180.3,16958.2,-0.58,2026-08-01,2026-12-04,0.0,2.0,2.0,2.0,0.0,1.5,0.0
+Index,Nifty500 Multicap Momentum Quality 50,Nifty500 Multicap Momentum Quality 50,Thematic,NSE,,D,Approaching,Demand,RBR,A+,13.0,40827.95,40629.95,41422.6,1.46,2026-11-27,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty500 Quality 50,Nifty500 Quality 50,Thematic,NSE,,D,Approaching,Supply,DBD,A,12.0,19556.4,19619.05,19274.85,1.44,2026-09-08,2026-12-04,2.0,1.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty500 Quality 50,Nifty500 Quality 50,Thematic,NSE,,W,Approaching,Supply,DBD,A+,13.0,19814.1,19888.9,19274.85,2.72,2026-08-24,2026-12-04,2.0,2.0,2.0,2.0,2.0,3.0,0.0
+Index,Nifty500 Shariah,Nifty500 Shariah,Thematic,NSE,,D,Approaching,Supply,RBD,A,11.0,7071.35,7087.2,7010.85,0.86,2026-12-01,2026-12-04,2.0,2.0,2.0,2.0,0.0,3.0,0.0
